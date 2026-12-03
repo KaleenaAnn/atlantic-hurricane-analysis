@@ -8,7 +8,7 @@
 
 This project explores whether the year in which an Atlantic tropical or subtropical cyclone occurred is associated with its **maximum recorded sustained wind speed** between 1990 and 2025.
 
-The NOAA/National Hurricane Center HURDAT2 data were cleaned and aggregated from **17,820 six-hourly observations** into **593 individual storm records**, one maximum wind-speed observation per storm. This aggregation reduces the within-storm dependence that would arise from treating repeated measurements as independent storms.
+The NOAA/National Hurricane Center HURDAT2 data were cleaned and aggregated from **17,820 six-hourly observations** into **593 storm-year records representing 592 unique storm identifiers**, one maximum wind-speed observation per storm. This aggregation reduces the within-storm dependence that would arise from treating repeated measurements as independent storms.
 
 ## Research question
 
@@ -23,6 +23,16 @@ The NOAA/National Hurricane Center HURDAT2 data were cleaned and aggregated from
 - Evaluate regression assumptions using residual plots.
 - Check sensitivity using Spearman rank correlation and year-clustered standard errors.
 
+### Unit of Analysis and Reproducibility Note
+
+The processed dataset contains 17,820 observations representing
+592 unique storm identifiers. Aggregation by StormID and Year
+produces 593 storm-year records because one cyclone (AL312005)
+spans two calendar years.
+
+The original data preparation script was not retained.
+The supplied R script reproduces the statistical analysis
+using the prepared dataset.
 
 ## Data Visualizations
 
