@@ -1,5 +1,7 @@
 # Atlantic Hurricane Intensity Analysis (1990–2025)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24768714.svg)](https://doi.org/10.5281/zenodo.24768714)
+
 **Statistical analysis of NOAA's Atlantic Hurricane Database (HURDAT2)**  
 **Author:** Kaleena Ann LaBerge  
 **Tools:** R, descriptive statistics, Pearson correlation, simple linear regression, Spearman correlation, regression diagnostics
@@ -117,5 +119,25 @@ correlation, regression modeling, and data visualization.
 
 | Date | Description of Changes |
 |---|---|
+| 2026-12-03 | Published Version 1.0 on Zenodo. Added DOI, ORCID identifier, publication metadata, and recommended academic citation. |
 | 2026-12-02 | Added original NOAA HURDAT2 source data, processed CSV dataset, and RData file. Updated documentation to support research reproducibility. |
 | 2026-11-13 | Initial research repository established, including research paper, R analysis script, and statistical visualizations. |
+
+## Research Publication
+
+**Publication Repository:** Zenodo  
+**Publication Type:** Preprint (non-peer-reviewed)  
+**Version:** 1.0  
+**Publication Date:** December 3, 2026  
+**License:** Creative Commons Attribution 4.0 International  
+
+**DOI:** https://doi.org/10.5281/zenodo.24768714
+
+**ORCID:** https://orcid.org/0009-0007-1148-3342
+
+### Recommended Citation (APA 7)
+
+LaBerge, K. (2026). *Statistical analysis of Atlantic
+tropical cyclone intensity trends using HURDAT2,
+1990–2025* (Version 1.0) [Preprint]. Zenodo.
+https://doi.org/10.5281/zenodo.24768714
