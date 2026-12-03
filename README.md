@@ -75,3 +75,37 @@ The report documents the methodology and findings. Full code-level reproduction 
 ## Portfolio
 
 [Professional website](https://kaleenaann.github.io/) · [LinkedIn](https://www.linkedin.com/in/kaleena-ann-laberge)
+
+## Research Data and Reproducibility
+
+The following datasets are included to support research transparency,
+independent verification, and reproducibility.
+
+| File | Description |
+|---|---|
+| `hurdat2-1851-2025-091226.txt` | Original NOAA Atlantic Hurricane Database (HURDAT2) source data |
+| `hurdat_1990_2025.csv` | Processed tropical cyclone dataset covering 1990–2025 |
+| `hurdat_1990_2025.RData` | Saved R data for statistical analysis |
+| `hurricane_analysis_recovered.R` | R script supporting the statistical analysis |
+| `storm_model_diagnostics.png` | Regression model diagnostic visualizations |
+| `storm_trend.png` | Visualization of storm intensity trends |
+
+### Original Data Source
+
+National Oceanic and Atmospheric Administration (NOAA),
+National Hurricane Center (NHC).
+
+https://www.nhc.noaa.gov/data/
+
+### Research Purpose
+
+This repository supports independent examination of Atlantic
+tropical cyclone intensity trends through statistical analysis,
+correlation, regression modeling, and data visualization.
+
+## Revision History
+
+| Date | Description of Changes |
+|---|---|
+| 2026-12-02 | Added original NOAA HURDAT2 source data, processed CSV dataset, and RData file. Updated documentation to support research reproducibility. |
+| 2026-11-13 | Initial research repository established, including research paper, R analysis script, and statistical visualizations. |
